@@ -2,29 +2,29 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "packageRules": [
     {
-      "matchPackagePatterns": [
-        "commons-httpclient:commons-httpclient",
-        "jaxen:jaxen",
-        "log4j:log4j",
-        "opensymphony:oscore",
-        "org.apache.velocity:velocity",
-        "^org.codehaus.jackson",
-        "^org.eclipse.gemini.blueprint"
+      "matchPackageNames": [
+        "/commons-httpclient:commons-httpclient/",
+        "/jaxen:jaxen/",
+        "/log4j:log4j/",
+        "/opensymphony:oscore/",
+        "/org.apache.velocity:velocity/",
+        "/^org.codehaus.jackson/",
+        "/^org.eclipse.gemini.blueprint/"
       ],
       "allowedVersions": "/.+[0-9]+-atlassian-[0-9]+$/"
     },
     {
-      "matchPackagePatterns": [
-        "^com.atlassian",
-        "net.java.dev.activeobjects"
+      "matchPackageNames": [
+        "/^com.atlassian/",
+        "/net.java.dev.activeobjects/"
       ],
       "allowedVersions": "/^[0-9]{1,3}\\.[0-9]+\\.[0-9]+(\\.[0-9]+)?$/"
     },
     {
-      "matchPackagePatterns": [
-        "com.google.code.findbugs:annotations",
-        "biz.aQute.bnd:biz.aQute.bndlib",
-        "io.atlassian.util.concurrent:atlassian-util-concurrent"
+      "matchPackageNames": [
+        "/com.google.code.findbugs:annotations/",
+        "/biz.aQute.bnd:biz.aQute.bndlib/",
+        "/io.atlassian.util.concurrent:atlassian-util-concurrent/"
       ],
       "allowedVersions": "/^[0-9]+\\.[0-9]+\\.[0-9]+(\\.[0-9]+)?$/"
     },
@@ -46,7 +46,7 @@
     },
     {
       "matchPackageNames": ["org.springframework.*"],
-      "updateTypes": ["major"],
+      "matchUpdateTypes": ["major"],
       "enabled": false
     },
     {
