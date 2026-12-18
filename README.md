@@ -45,7 +45,7 @@ Presets combine with each other and with Renovate's built-in presets:
 | Preset | Purpose |
 |---|---|
 | `backend` | `common` + node and maven rules, major updates disabled |
-| `frontend` | `common` + node and maven rules, branch prefix `issue/renovate-` |
+| `frontend` | `common` + node and maven rules; `branchPrefixOld` keeps existing `issue/renovate-` branches and PRs in use |
 | `common` | `config:recommended`, weekend schedule, patch grouping, OSV summary on the dependency dashboard |
 | `package-rules-maven` | version allow and deny lists for Maven artifacts (Atlassian forks, off-flavour qualifiers) |
 | `package-rules-node` | groups lint, test, Babel, webpack/Rspack bundler and rollup packages; includes `frontend-atlaskit-react` |
