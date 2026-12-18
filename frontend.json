@@ -5,5 +5,5 @@
     "github>atlassian-labs/server-platform-renovate-config:package-rules-node",
     "github>atlassian-labs/server-platform-renovate-config:package-rules-maven"
   ],
-  "branchPrefix": "issue/renovate-"
+  "branchPrefixOld": "issue/renovate-"
 }
