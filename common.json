@@ -24,11 +24,11 @@
       "groupName": "patches"
     },
     {
-      "description": "Skip the minimum release age check for replacements. Renovate has no release date for them (renovatebot/renovate#39400), so the renovate/minimum-release-age status stays pending forever and blocks the PR. Remove once the bot runs a Renovate version that fixes it.",
+      "description": "Keep the npm lockfile cutoff when Renovate omits a replacement's release timestamp (renovatebot/renovate#39400).",
       "matchUpdateTypes": [
         "replacement"
       ],
-      "minimumReleaseAge": null
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ]
 }
