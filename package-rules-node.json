@@ -19,8 +19,8 @@
     {
       "matchPackageNames": [
         "atlassian-webresource-webpack-plugin",
+        "@atlassian/webresource-webpack-plugin",
         "mini-css-extract-plugin",
-        "webpack",
         "/^webpack/",
         "/^@rspack//",
         "/^rspack($|-)/",
