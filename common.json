@@ -22,6 +22,13 @@
         "patch"
       ],
       "groupName": "patches"
+    },
+    {
+      "description": "Renovate leaves the publish date unset on replacement updates (renovatebot/renovate#39400). Allow those PRs to proceed without a permanently pending age check. npm still tries to apply the three-day cutoff when generating the lockfile.",
+      "matchUpdateTypes": [
+        "replacement"
+      ],
+      "minimumReleaseAgeBehaviour": "timestamp-optional"
     }
   ]
 }
